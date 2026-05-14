@@ -37,6 +37,7 @@ router.get('/leituras', async (req, res) => {
   GET http://localhost:3000/leituras/data/2026-05-11
 */
 router.get('/leituras/data/:data', async (req, res) => {
+  //código da busca por data
   try {
     const { data } = req.params;
 
