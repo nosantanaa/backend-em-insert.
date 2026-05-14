@@ -17,7 +17,10 @@ app.use(express.json());
 app.get('/', (req, res) => {
   res.status(200).json({
     mensagem: 'API Estação meteorológica',
-    descricao: 'Rota /api/leituras lê dados do PostgreSQL.',
+    rotas: {
+      todasLeituras: '/api/leituras',
+      pesquisaPorData: '/api/leituras/data/2026-04-01'
+    }
   });
 });
 
